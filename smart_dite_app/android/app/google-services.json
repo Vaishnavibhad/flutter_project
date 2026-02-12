@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "440135587507",
+    "project_id": "fir-39fae",
+    "storage_bucket": "fir-39fae.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:440135587507:android:5db0fda1188531792882c6",
+        "android_client_info": {
+          "package_name": "com.example.smart_dite_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "440135587507-6sgj9rk31pbbbuoui0u7q56ug45u2433.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6HqGEOnlZbMUMglkvk04Gm7fnb45BZAA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "440135587507-6sgj9rk31pbbbuoui0u7q56ug45u2433.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
